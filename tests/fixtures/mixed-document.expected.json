@@ -1,0 +1,18 @@
+{
+  "_source": "assessment fixture pack (local only)",
+  "sha256": "a04fa01b84262b7a6b1ae0dbf044fafd400224980dfabb084b68ce6dec54e38f",
+  "pages": 5,
+  "page_types": {
+    "scanned": [
+      2
+    ],
+    "table": [
+      3,
+      4
+    ]
+  },
+  "phrases": {
+    "0": "BERT: Pre-training of Deep Bidirectional Transformers",
+    "3": "SEGMENT-PAIR"
+  }
+}

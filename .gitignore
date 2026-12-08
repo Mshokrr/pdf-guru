@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.DS_Store
+
+# Downloaded test fixtures (python tests/fetch_fixtures.py) and example output
+tests/fixtures/*.pdf
+examples/output/
